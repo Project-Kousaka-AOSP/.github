@@ -1,4 +1,4 @@
-# 🍊 Project Kousaka
+# 🍊 Project Kousaka AOSP Divison
 
 ### My Little Android Can't Be This Cute!
 
